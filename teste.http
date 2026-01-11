@@ -1,0 +1,22 @@
+### GET request to example server
+GET https://examples.http-client.intellij.net/get
+    ?generated-in=IntelliJ IDEA
+
+###
+
+POST http://localhost:8081/pedidos
+Content-Type: application/json
+
+{
+  "descricao": "Pedido Teste ABC",
+  "itens": [
+    {
+      "nome": "Item 3",
+      "quantidade": 6
+    },
+    {
+      "nome": "Item 8",
+      "quantidade": 4
+    }
+  ]
+}
